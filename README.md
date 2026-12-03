@@ -2,8 +2,6 @@
 
 Un gioco dei pacchi in 3D che si gioca nel browser, sia dal computer sia dal telefono.
 
-**Gioca qui:** https://TUO-NOME-UTENTE.github.io/gamepack/  ← sostituisci con il tuo indirizzo
-
 ## Come si gioca
 
 1. Scegli il tuo pacco. Lo tieni fino alla fine.
